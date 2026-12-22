@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="359" viewBox="0 0 900 359" role="img" aria-label="ESLint output listing eight fake tests in user.test.js">
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre;fill:#d6deeb}</style>
+<rect width="900" height="359" rx="10" fill="#11151c"/><rect x=".5" y=".5" width="899" height="358" rx="10" fill="none" stroke="#2b3240"/>
+<text x="28" y="42" xml:space="preserve" fill="#8fd694">$ npx eslint user.test.js</text>
+<text x="28" y="88" xml:space="preserve" text-decoration="underline">user.test.js</text>
+<text x="28" y="111" xml:space="preserve"><tspan fill="#7c8798">   4:1   </tspan><tspan fill="#ff6b6b">error</tspan>    This mocks &#x27;./user.js&#x27;, the module this file tests, so the real code never runs</text>
+<text x="28" y="134" xml:space="preserve"><tspan fill="#7c8798">  10:1   </tspan><tspan fill="#ff6b6b">error</tspan>    This test only checks values and mocks it creates itself</text>
+<text x="28" y="157" xml:space="preserve"><tspan fill="#7c8798">  17:3   </tspan><tspan fill="#ff6b6b">error</tspan>    This assertion always passes, whatever the code does</text>
+<text x="28" y="180" xml:space="preserve"><tspan fill="#7c8798">  22:3   </tspan><tspan fill="#ff6b6b">error</tspan>    The matcher is never called, so nothing is checked</text>
+<text x="28" y="203" xml:space="preserve"><tspan fill="#7c8798">  28:5   </tspan><tspan fill="#ff6b6b">error</tspan>    This catch drops the failure of an assertion in the try block</text>
+<text x="28" y="226" xml:space="preserve"><tspan fill="#7c8798">  35:14  </tspan><tspan fill="#f5c451">warning</tspan>  This return makes the test pass without checking anything</text>
+<text x="28" y="249" xml:space="preserve"><tspan fill="#7c8798">  39:1   </tspan><tspan fill="#f5c451">warning</tspan>  This test or suite is switched off with no reason given</text>
+<text x="28" y="272" xml:space="preserve"><tspan fill="#7c8798">  43:1   </tspan><tspan fill="#ff6b6b">error</tspan>    This test does nothing that could fail, so it always passes</text>
+<text x="28" y="318" xml:space="preserve" fill="#ff6b6b" font-weight="bold">✖ 8 problems (6 errors, 2 warnings)</text>
+</svg>
