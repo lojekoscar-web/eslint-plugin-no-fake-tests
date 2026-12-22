@@ -44,10 +44,8 @@ They understand Vitest, Jest, Mocha, Playwright, Bun and `node:test`.
 
 ## Install
 
-Not on npm yet. Until then, install it from GitHub:
-
 ```sh
-npm install --save-dev github:lojekoscar-web/eslint-plugin-no-fake-tests
+npm install --save-dev eslint-plugin-no-fake-tests
 ```
 
 ### ESLint 9 or later
